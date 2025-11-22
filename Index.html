@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ecommerce Web</title>
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Mahad<span>  Codes</span></h1>
+
+  <nav id="navbar">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+
+    <div class="auth-buttons">
+      <button class="register-btn">Register</button>
+      <button class="login-btn">Login</button>
+    </div>
+  </nav>
+
+  <div class="hamburger" id="hamburger">☰</div>
+</header>
+
+
+<div id="rightSidebar" class="right-sidebar">
+  <span class="close-btn" onclick="closeSidebar()">&times;</span>
+  <a href="index.html">Home</a>
+  <a href="owner.html">Admin</a>
+</div>
+
+<section class="container">
+  <h2>Categories</h2>
+  <div id="categoryList" class="category-box"></div>
+
+  <h2>Products</h2>
+  <div id="productList" class="product-box"></div>
+</section>
+<footer>
+  <div class="footer-container">
+    <h2 class="footer-logo">Mahad<span>Codes</span></h2>
+
+    <div class="footer-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+
+  <p class="footer-bottom">© 2025 Mahad Codes. All Rights Reserved.</p>
+</footer>
+
+
+<script src="app.js"></script>
+</body>
+</html>

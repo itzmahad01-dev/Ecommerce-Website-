@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="admin-container" id="loginBox">
+  <h2>Admin Login</h2>
+  <input type="password" id="adminPass" placeholder="Enter Password">
+  <button onclick="checkLogin()">Login</button>
+</div>
+
+<div class="admin-container hidden" id="adminPanel">
+
+  <h2>Add Category</h2>
+  <input type="text" id="categoryName" placeholder="Category Name">
+  <button onclick="addCategory()">Add Category</button>
+
+  <h2>Add Product</h2>
+  <input type="text" id="productName" placeholder="Product Name">
+  <input type="number" id="productPrice" placeholder="Price">
+  <input type="text" id="productImage" placeholder="Image URL">
+  <select id="productCategory"></select>
+  <button onclick="addProduct()">Add Product</button>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
